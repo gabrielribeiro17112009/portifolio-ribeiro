@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriel Ribeiro - Jogador Profissional | Portfólio da Carreira</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<header class="header">
+    <a href="#" class="logo">&lt;Dev/Gabriel Ribeiro Leite&gt;</a>
+    <nav class="nav">
+        </nav>
+
+    <div class="lang-selector">
+        <button type="button" style="background: none; border: none; padding: 0; cursor: pointer;">
+            <img src="download.jpg" alt="Descrição do botão" width="30">
+          </button>          
+        <span>|</span>
+        <button type="button" style="background: none; border: none; padding: 0; cursor: pointer;">
+            <img src="download.png" alt="Descrição do botão" width="30">
+          </button>         
+    </div>
+
+    <button id="mode-toggle" title="Alternar Modo Escuro/Claro">
+        <i class="fas fa-sun"></i> 
+    </button>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <p class="greeting" data-key="heroGreeting">Olá, eu sou um jogador de futebol</p>
+        <h1 data-key="heroName">Gabriel Ribeiro</h1>
+        <p class="bio" data-key="heroBio">Sou mundialmente famoso e também o melhor da História. Com foco em [Campeão do Mundo] e [Bola de Ouro].</p>
+        <a href="#projetos" class="btn primary-btn" data-key="heroButton">Ver minhas Conquistas</a>
+        </div>
+    </section>
+
+    <section id="habilidades" class="skills section">
+        <h2>Minhas Habilidades</h2>
+        <div class="skills-grid">
+            <div class="skill-item">
+                <p>Controle de bola</p>
+                <div class="bar-container"><div class="bar" data-percent="95"></div></div>
+            </div>
+            <div class="skill-item">
+                <p>Dribles</p>
+                <div class="bar-container"><div class="bar" data-percent="85"></div></div>
+            </div>
+             <div class="skill-item">
+                <p>Finalização</p>
+                <div class="bar-container"><div class="bar" data-percent="75"></div></div>
+            </div>
+             <div class="skill-item">
+                <p>Visão de jogo</p>
+                <div class="bar-container"><div class="bar" data-percent="80"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projetos" class="projects section">
+        <h2>Meus títulos conquistados na Carreira</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-overlay">
+                    <h3>Copa do Mundo (FIFA) 3x</h3>
+                    <img src = "Copa-do-Mundo-2026-conheca-a-Trionda-bola-oficial-0021348700202510040824.webp" width="350">
+                    <div class="project-links">
+                        <a href="#" target="_blank" class="btn small-btn">Partidas</a>
+                        <a href="#" target="_blank" class="btn small-btn outline-btn"><i class="fab fa-github"></i> Números</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-overlay">
+                    <h3>Bola de Ouro (FIFA) 9x</h3>
+                    <img src = "3010-Bola-de-Ouro-layout_site.webp" width="250">
+                    <div class="project-links">
+                        <a href="#" target="_blank" class="btn small-btn">Partidas</a>
+                        <a href="#" target="_blank" class="btn small-btn outline-btn"><i class="fab fa-github"></i> Números</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-overlay">
+                    <h3>Champions League (UEFA) 6x</h3>
+                    <img src = "2023-06-10t173942z-1803098591-up1ej6a1d23ca-rtrmadp-3-soccer-champions-mci-int-report.webp" width="300">
+                    <div class="project-links">
+                        <a href="#" target="_blank" class="btn small-btn">Partidas</a>
+                        <a href="#" target="_blank" class="btn small-btn outline-btn"><i class="fab fa-github"></i> Números</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact section">
+        <h2>Coleque sua senha e email para fazar parcerias</h2>
+        <p>Entre em contato para parcerias de marcars e propagandas.</p>
+        <form id="contact-form">
+            <input type="text" name="name" placeholder="Seu Nome" required>
+            <input type="email" name="email" placeholder="Seu Email" required>
+            <textarea name="message" placeholder="Sua Mensagem" required></textarea>
+            <button type="submit" class="btn primary-btn">Enviar Mensagem</button>
+            <p id="form-message" class="message-feedback"></p>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Gabriel Ribeiro Leite. Neymar melhor que Pelé.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
